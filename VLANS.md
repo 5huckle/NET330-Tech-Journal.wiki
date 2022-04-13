@@ -1,3 +1,7 @@
+### TIPS
+
+* Trunk port is usually the port connecting to the higher level router
+
 ### USEFUL SWITCH CLI COMMANDS 
 
 * (config)interface range FastEthernet 0/x-y (let's you configure multiple ports at one time)
